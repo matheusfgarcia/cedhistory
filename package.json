@@ -1,0 +1,9 @@
+{
+  "name": "cedh-pod-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A lightweight shared cEDH pod and game tracker",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "pg": "^8.16.3" },
+  "engines": { "node": ">=18" }
+}

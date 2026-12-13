@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: cedh-pod-ledger
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: DATABASE_URL
+        sync: false
